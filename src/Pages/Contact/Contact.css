@@ -1,0 +1,27 @@
+.page_title { margin: 0; font-size: 26px; }
+.page_lead { margin: 10px 0 18px; color: var(--muted); line-height: 1.6; }
+
+.form {
+  display: grid;
+  gap: 12px;
+  max-width: 560px;
+}
+
+.field { display: grid; gap: 6px; }
+.field span { font-weight: 700; }
+
+.field input,
+.field textarea {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px 12px;
+  font: inherit;
+  color: var(--text);
+  background: rgba(255,255,255,0.03);
+}
+
+.field input:focus,
+.field textarea:focus {
+  outline: 2px solid rgba(56,189,248,0.35);
+  outline-offset: 2px;
+}

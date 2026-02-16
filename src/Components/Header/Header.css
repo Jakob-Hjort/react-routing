@@ -1,0 +1,34 @@
+.header {
+  padding: 18px 18px 14px;
+  background: linear-gradient(90deg, rgba(56,189,248,0.12), rgba(167,139,250,0.10));
+  border-bottom: 1px solid var(--border);
+}
+
+.header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.header__title {
+  margin: 0;
+  font-size: 22px;
+  letter-spacing: 0.2px;
+}
+
+.header__subtitle {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.header__badge {
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(56,189,248,0.35);
+  background: rgba(56,189,248,0.12);
+  color: var(--text);
+  font-size: 13px;
+  white-space: nowrap;
+}

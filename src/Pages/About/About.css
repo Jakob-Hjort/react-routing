@@ -1,0 +1,16 @@
+.page_title { margin: 0; font-size: 26px; }
+.page_lead { margin: 10px 0 18px; color: var(--muted); line-height: 1.6; }
+
+.aboutBox {
+  border: 1px solid var(--border);
+  background: rgba(167,139,250,0.08);
+  border-radius: 14px;
+  padding: 14px;
+}
+
+.aboutBox ol {
+  margin: 10px 0 0;
+  padding-left: 18px;
+}
+
+.aboutBox li { margin: 8px 0; }

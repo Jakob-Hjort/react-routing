@@ -1,0 +1,27 @@
+.page__title { margin: 0; font-size: 26px; }
+.page__lead { margin: 10px 0 18px; color: var(--muted); line-height: 1.6; }
+
+.cards {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.card {
+  border: 1px solid var(--border);
+  background: rgba(255,255,255,0.03);
+  border-radius: 14px;
+  padding: 14px;
+}
+
+.primaryBtn {
+  margin-top: 10px;
+  border: 1px solid rgba(56,189,248,0.45);
+  background: rgba(56,189,248,0.14);
+  color: var(--text);
+  border-radius: 12px;
+  padding: 10px 12px;
+  cursor: pointer;
+}
+
+.primaryBtn:hover { background: rgba(56,189,248,0.18); }
