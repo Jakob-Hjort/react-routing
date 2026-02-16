@@ -23,6 +23,13 @@ export default function Navigation() {
           </NavLink>
 
           <NavLink
+            to="/products"
+            className={({ isActive }) => (isActive ? "nav_link active" : "nav_link")}
+          >
+            Products
+          </NavLink>
+
+          <NavLink
             to="/about"
             className={({ isActive }) => (isActive ? "nav_link active" : "nav_link")}
           >

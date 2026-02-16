@@ -1,0 +1,80 @@
+.productCard {
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.productCard_imgWrap {
+ margin: 12px;              /* luft til card-border */
+  height: 190px;
+  border-radius: 14px;       /* lidt mindre end card */
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: rgba(0, 0, 0, 0.18);
+}
+
+.productCard_img {
+   width: 100%;
+  height: 100%;
+  object-fit: contain;       /* ✅ undgår at den “skærer” ind i kanten */
+  display: block;
+  padding: 10px;             /* ✅ ekstra luft omkring produktfoto */
+}
+
+.productCard_body {
+  padding: 12px;
+  display: grid;
+  gap: 10px;
+}
+
+.productCard_top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.productCard_title {
+  margin: 0;
+  font-size: 16px;
+}
+
+.productCard_price {
+  font-weight: 700;
+  border: 1px solid rgba(56, 189, 248, 0.45);
+  background: rgba(56, 189, 248, 0.12);
+  padding: 4px 8px;
+  border-radius: 999px;
+}
+
+.productCard_desc {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.productCard_thumbs {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.productCard_thumb {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  object-fit: cover;
+  border: 1px solid var(--border);
+}
+
+.productCard_link,
+.productCard_titleLink {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+}
+
+.productCard_titleLink:hover {
+  text-decoration: underline;
+}
